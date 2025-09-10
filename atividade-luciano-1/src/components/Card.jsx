@@ -3,7 +3,7 @@ import './Card.css';
 
 /**
  * Componente Card que exibe um título e uma descrição.
- * @param {{titulo: string, descricao: string}} props - As propriedades do componente.
+ * @param {{titulo: string, descricao: string}} props
  */
 const Card = ({ titulo, descricao }) => {
   return (
